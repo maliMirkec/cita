@@ -24,20 +24,20 @@
   },
   "homepage": "https://github.com/maliMirkec/cita#readme",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.7",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.1.1",
-    "@anthropic-ai/sdk": "^1.2.0",
-    "staticrafter": "^0.3.0"
+    "@anthropic-ai/sdk": "^1.25.0",
+    "markdown-it": "^14.5.0",
+    "staticrafter": "^0.5.0-rc.1"
   },
   "devDependencies": {
-    "@netlify/zip-it-and-ship-it": "^16.5.0",
-    "@shopify/prettier-plugin-liquid": "^1.11.2",
-    "autoprefixer": "^10.6.1",
+    "@shopify/prettier-plugin-liquid": "^1.11.9",
+    "autoprefixer": "^10.7.1",
     "clean-css": "^5.3.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "postcss": "^8.5.31",
-    "prettier": "^3.9.10"
+    "lint-staged": "^17.7.1",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3"
   },
   "lint-staged": {
     "*.{css,js,cjs,mjs,ts,tsx,md,liquid}": "prettier --write"
