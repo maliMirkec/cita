@@ -27,3 +27,12 @@
   to = "/en/"
   status = 302
   force = true
+
+[[headers]]
+  for = "/designer/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self'"
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    X-Robots-Tag = "noindex"
+    Cache-Control = "no-store"
