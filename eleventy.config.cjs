@@ -10,7 +10,7 @@ module.exports = async function (eleventyConfig) {
     await import('staticrafter/eleventy');
   eleventyConfig.addPlugin(staticrafter, {
     hosted: true,
-    media: { provider: 'cloudinary', direct: true },
+    media: { provider: 'cloudinary', direct: true, folder: ['', 'cita'] },
     uploadFolder: () => 'cita',
   });
   // Add BRANCH environment variable as global data
@@ -27,7 +27,14 @@ module.exports = async function (eleventyConfig) {
   // Filter to read and return file contents
   eleventyConfig.addFilter('readFile', (filePath) => {
     try {
-      const fullPath = path.join(__dirname, '_site', filePath);
+      const root = path.join(__dirname, '_site');
+      const fullPath = path.resolve(root, `.${path.sep}${String(filePath)}`);
+      if (
+        !fullPath.startsWith(root + path.sep) ||
+        path.extname(fullPath) !== '.css'
+      ) {
+        throw new Error('Only CSS files from _site can be read.');
+      }
       return fs.readFileSync(fullPath, 'utf8');
     } catch (err) {
       console.error(`Error reading file ${filePath}:`, err);
