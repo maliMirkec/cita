@@ -4,7 +4,7 @@ lang: en
 altLang: hr
 altPage: /hr/
 title: Your partner for websites that give you an advantage
-description: Studio CiTA engineers challenging websites and high-performing stores that visitors love to use and owners love to run.
+description: Studio CiTA engineers challenging websites and high-performing stores that visitors love to use and owners love to run.**
 sections:
   - title:
       line1: Your partner for
