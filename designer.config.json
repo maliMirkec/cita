@@ -17,7 +17,7 @@
     "dataFiles": [
       { "file": "src/_data/site.json", "label": "Site", "scope": "site" }
     ],
-    "github": { "repo": "maliMirkec/cita", "base": "develop" }
+    "github": { "repo": "maliMirkec/cita", "base": "develop", "clientId": "Iv23libzmeAdZhy9pd8q" }
   },
   "page": {
     "order": ["title", "slug", "description", "altLang", "altPage"],
