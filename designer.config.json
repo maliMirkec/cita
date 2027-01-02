@@ -12,7 +12,7 @@
       "defaults": { "layout": "default" }
     },
     "posts": ["src/*/blog/*.md", "!src/*/blog/index.md"],
-    "mediaEmbed": "{% cldnryfetch \"{id}\" \"{rest}\" 800 %}",
+    "mediaEmbed": "{% cldnryfetch \"{id}\" \"{alt}\" 800 %}",
     "seo": { "baseUrl": "https://www.cita.hr" },
     "dataFiles": [
       { "file": "src/_data/site.json", "label": "Site", "scope": "site" }
